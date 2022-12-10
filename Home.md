@@ -5,4 +5,5 @@ Welcome to the avengers wiki!
 
 Lorem Ipsum es simplemente el texto de relleno de las imprentas y archivos de texto. Lorem Ipsum ha sido el texto de relleno estándar de las industrias.
 
-Aqui ouede ver la [Instalacion](instalacion web)
+Aqui ouede ver la [Instalacion](instalacion web).
+ [ins](https://github.com/Mineslu/avengers/wiki/Instalacion-web)
